@@ -1,0 +1,6 @@
+venv/
+.new/
+
+staticfiles/
+
+db.sqlite3
